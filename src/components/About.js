@@ -19,7 +19,7 @@ export default function About() {
           {/* Badge */}
           <div className="absolute -bottom-4 -right-2 md:-right-5 bg-gold text-navy
                           px-5 py-4 rounded-xl shadow-xl text-center font-playfair">
-            <strong className="text-[2.2rem] block leading-none">2017</strong>
+            <strong className="text-[2.2rem] block leading-none">2015</strong>
             <span className="text-[0.68rem] tracking-widest uppercase block mt-1">Founded</span>
           </div>
         </div>

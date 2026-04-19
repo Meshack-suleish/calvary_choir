@@ -81,7 +81,7 @@ export default function Gallery() {
       <div className="md:hidden grid grid-cols-2 gap-3 max-w-lg mx-auto">
         {tiles.map((tile) => (
           <div key={tile.label} className="relative overflow-hidden rounded-xl group h-44">
-            <img
+            <Image
               src={tile.src}
               alt={tile.alt}
               loading="lazy"
